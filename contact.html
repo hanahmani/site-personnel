@@ -1,0 +1,107 @@
+<!doctype html>
+<!-- Site personnel - Hana Hmani - Programmation web I -->
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <!-- pour un bon affichage sur téléphone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Hana Hmani</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="haut">
+
+    <!-- ===== en-tête + menu ===== -->
+    <header id="entete">
+        <div class="conteneur">
+            <a href="index.html" id="logo">Hana Hmani</a>
+            <input type="button" id="boutonMenu" value="Menu">
+            <nav id="menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html" class="actif">Contact</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bandeau">
+        <div class="conteneur">
+            <h1>Contact</h1>
+            <p>Une question, un projet ou une proposition de stage ? Écrivez-moi, je réponds rapidement.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="conteneur">
+
+            <aside id="coordonnees">
+                <h2>Coordonnées</h2>
+                <ul>
+                    <li><img src="images/icones/email.svg" alt="" class="iconeContact"> <a href="mailto:hanahmani3@gmail.com">hanahmani3@gmail.com</a></li>
+                    <li><img src="images/icones/linkedin.svg" alt="" class="iconeContact"> <a href="https://www.linkedin.com/in/hana-hmani-996b41337/" target="_blank">LinkedIn : hana-hmani</a></li>
+                    <li><img src="images/icones/github.svg" alt="" class="iconeContact"> <a href="https://github.com/hanahmani" target="_blank">GitHub : hanahmani</a></li>
+                    <li><strong>Localisation :</strong> Sfax, Tunisie</li>
+                </ul>
+            </aside>
+
+            <form id="formContact" name="formContact" action="mailto:hanahmani3@gmail.com" method="post" onsubmit="return verifierContact()">
+                <fieldset>
+                    <legend>Envoyer un message</legend>
+
+                    <p>
+                        <label for="nom">Nom complet</label><br>
+                        <input type="text" name="nom" id="nom" placeholder="Ex : Amine Ben Ali" required>
+                    </p>
+
+                    <p>
+                        <label for="email">E-mail</label><br>
+                        <input type="email" name="email" id="email" placeholder="Ex : nom@exemple.com" required>
+                    </p>
+
+                    <p>
+                        <label for="sujet">Sujet</label><br>
+                        <input type="text" name="sujet" id="sujet" placeholder="Ex : Proposition de stage" required>
+                    </p>
+
+                    <p>
+                        <label for="message">Message</label><br>
+                        <textarea name="message" id="message" rows="7" required></textarea>
+                    </p>
+
+                    <p class="actions">
+                        <input type="submit" value="Envoyer le message" class="bouton boutonPrincipal">
+                        <input type="reset" value="Effacer" class="bouton boutonSecondaire">
+                    </p>
+                </fieldset>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- ===== pied de page ===== -->
+    <footer>
+        <div class="conteneur">
+            <p>&copy; 2026 Hana Hmani, élève ingénieure en génie logiciel à l'IIT, Sfax.</p>
+            <p>
+                <a href="https://www.linkedin.com/in/hana-hmani-996b41337/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/hanahmani" target="_blank">GitHub</a>
+                <a href="mailto:hanahmani3@gmail.com">E-mail</a>
+            </p>
+        </div>
+    </footer>
+
+    <a href="#haut" id="retourHaut">Haut</a>
+
+    <script type="text/javascript" src="js/script.js"></script>
+
+</body>
+</html>

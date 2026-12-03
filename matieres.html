@@ -1,0 +1,218 @@
+<!doctype html>
+<!-- Site personnel - Hana Hmani - Programmation web I -->
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <!-- pour un bon affichage sur téléphone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Matières et projets | Hana Hmani</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="haut">
+
+    <!-- ===== en-tête + menu ===== -->
+    <header id="entete">
+        <div class="conteneur">
+            <a href="index.html" id="logo">Hana Hmani</a>
+            <input type="button" id="boutonMenu" value="Menu">
+            <nav id="menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html" class="actif">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bandeau">
+        <div class="conteneur">
+            <h1>Matières et projets</h1>
+            <p>Les matières étudiées pendant ma formation et les projets que j'ai réalisés.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="conteneur">
+            <h2>Matières étudiées</h2>
+            <!-- À VÉRIFIER : adapter la liste au programme exact suivi -->
+
+            <div class="cadreTableau">
+                <table>
+                    <caption>Principales matières par domaine</caption>
+                    <tr>
+                        <th>Domaine</th>
+                        <th>Matières</th>
+                    </tr>
+                    <tr>
+                        <td>Programmation</td>
+                        <td>Algorithmique et structures de données, programmation orientée objet (Java), programmation C# et .NET</td>
+                    </tr>
+                    <tr>
+                        <td>Développement web</td>
+                        <td>Programmation web I (HTML5, CSS3, JavaScript), frameworks web</td>
+                    </tr>
+                    <tr>
+                        <td>Données</td>
+                        <td>Bases de données relationnelles, langage SQL</td>
+                    </tr>
+                    <tr>
+                        <td>Génie logiciel</td>
+                        <td>Conception UML, gestion de projet et méthodes agiles</td>
+                    </tr>
+                    <tr>
+                        <td>Systèmes et réseaux</td>
+                        <td>Systèmes d'exploitation, réseaux informatiques</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <section class="section sectionGrise" id="projets">
+        <div class="conteneur">
+            <h2>Projets réalisés</h2>
+            <p class="introSection">
+                Projets universitaires et personnels. Les boutons « Voir les fonctionnalités »
+                affichent le détail des deux projets principaux.
+            </p>
+
+            <!-- Pour ajouter une image à un projet, placer dans l'article :
+                 <img src="images/projets/nom-image.jpg" alt="Capture du projet" class="imageProjet"> -->
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet de fin d'études, en binôme</p>
+                <h3>Microservice de notification multi-canal</h3>
+                <p>Envoi et suivi automatique de notifications par Email, SMS et WhatsApp, chez RoboCare.</p>
+                <ul class="badges">
+                    <li>Java</li>
+                    <li>Spring Boot</li>
+                    <li>React</li>
+                    <li>MySQL</li>
+                    <li>Docker</li>
+                </ul>
+                <!-- Zone dépliable : hauteur 0 en CSS, ouverte par JavaScript -->
+                <div class="details" id="details1">
+                    <ul>
+                        <li>Gestion des notifications et des statuts</li>
+                        <li>Automatisation des envois</li>
+                        <li>Webhooks</li>
+                        <li>Planification et escalade</li>
+                        <li>JWT et gestion des rôles</li>
+                    </ul>
+                </div>
+                <input type="button" class="boutonDetails" id="boutonDetails1" value="Voir les fonctionnalités" onclick="basculerDetails(1)">
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet universitaire</p>
+                <h3>Plateforme E-learning</h3>
+                <p>Plateforme d'apprentissage en ligne avec un espace dédié à chaque type d'utilisateur.</p>
+                <ul class="badges">
+                    <li>Angular</li>
+                    <li>ASP.NET Core</li>
+                    <li>SQL Server</li>
+                </ul>
+                <div class="details" id="details2">
+                    <ul>
+                        <li>Espaces administrateur, formateur et client</li>
+                        <li>Gestion des formations</li>
+                        <li>Suivi des apprenants</li>
+                        <li>Certificats générés selon les résultats</li>
+                    </ul>
+                </div>
+                <input type="button" class="boutonDetails" id="boutonDetails2" value="Voir les fonctionnalités" onclick="basculerDetails(2)">
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet universitaire</p>
+                <h3>Réservation de terminaux partagés</h3>
+                <p>Application qui permet de gérer les terminaux partagés et de les réserver.</p>
+                <ul class="badges">
+                    <li>.NET</li>
+                    <li>C#</li>
+                </ul>
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">NASA Space Apps Challenge 2024</p>
+                <h3>Orrery interactif</h3>
+                <p>Conception en équipe d'un modèle interactif du système solaire pendant le hackathon de la NASA.</p>
+                <ul class="badges">
+                    <li>Hackathon</li>
+                    <li>Travail en équipe</li>
+                </ul>
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet informatique</p>
+                <h3>Jeu vidéo</h3>
+                <p>Développement d'un jeu vidéo avec le moteur Unity.</p>
+                <ul class="badges">
+                    <li>Unity</li>
+                    <li>C#</li>
+                </ul>
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet universitaire</p>
+                <h3>Boutique en ligne</h3>
+                <p>Création de l'interface d'une boutique de vente en ligne.</p>
+                <ul class="badges">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Projet de gestion Agile</p>
+                <h3>Application Agile</h3>
+                <p>Application développée en suivant une démarche de gestion de projet Agile.</p>
+                <ul class="badges">
+                    <li>Spring Boot</li>
+                    <li>Méthodes agiles</li>
+                </ul>
+            </article>
+
+            <article class="carte carteProjet">
+                <p class="contexte">Programmation web I, 2026-2027</p>
+                <h3>Ce site personnel</h3>
+                <p>Site de dix pages réalisé uniquement avec HTML5, CSS3 et JavaScript, hébergé sur GitHub Pages.</p>
+                <ul class="badges">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript</li>
+                </ul>
+                <a href="https://github.com/hanahmani" target="_blank" class="lienCarte">Mes dépôts GitHub</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ===== pied de page ===== -->
+    <footer>
+        <div class="conteneur">
+            <p>&copy; 2026 Hana Hmani, élève ingénieure en génie logiciel à l'IIT, Sfax.</p>
+            <p>
+                <a href="https://www.linkedin.com/in/hana-hmani-996b41337/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/hanahmani" target="_blank">GitHub</a>
+                <a href="mailto:hanahmani3@gmail.com">E-mail</a>
+            </p>
+        </div>
+    </footer>
+
+    <a href="#haut" id="retourHaut">Haut</a>
+
+    <script type="text/javascript" src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,207 @@
+<!doctype html>
+<!-- Site personnel - Hana Hmani - Programmation web I -->
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <!-- pour un bon affichage sur téléphone -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Quiz | Hana Hmani</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="haut">
+
+    <!-- ===== en-tête + menu ===== -->
+    <header id="entete">
+        <div class="conteneur">
+            <a href="index.html" id="logo">Hana Hmani</a>
+            <input type="button" id="boutonMenu" value="Menu">
+            <nav id="menu">
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="parcours.html">Parcours</a></li>
+                <li><a href="competences.html">Compétences</a></li>
+                <li><a href="experiences.html">Expériences</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="matieres.html">Projets</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html" class="actif">Quiz</a></li>
+                <li><a href="temoignage.html">Témoignage</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="bandeau">
+        <div class="conteneur">
+            <h1>Quiz : les bases du web</h1>
+            <p>Dix questions sur HTML, CSS et JavaScript. Répondez, puis cliquez sur « Valider mes réponses » pour obtenir votre note sur 20 et la liste des bonnes réponses.</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="conteneur">
+
+            <form name="formQuiz" id="formQuiz">
+
+                <fieldset class="question" id="blocq1">
+                    <legend>Question 1 : Que signifie HTML ?</legend>
+                    <input type="radio" name="q1" id="q1a" value="a">
+                    <label for="q1a">HyperText Markup Language</label><br>
+                    <input type="radio" name="q1" id="q1b" value="b">
+                    <label for="q1b">HighText Machine Language</label><br>
+                    <input type="radio" name="q1" id="q1c" value="c">
+                    <label for="q1c">Hyper Tool Multi Language</label><br>
+                    <input type="radio" name="q1" id="q1d" value="d">
+                    <label for="q1d">Home Text Markup Link</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq2">
+                    <legend>Question 2 : Quelle balise affiche le titre le plus important d'une page ?</legend>
+                    <input type="radio" name="q2" id="q2a" value="a">
+                    <label for="q2a">&lt;title&gt;</label><br>
+                    <input type="radio" name="q2" id="q2b" value="b">
+                    <label for="q2b">&lt;head&gt;</label><br>
+                    <input type="radio" name="q2" id="q2c" value="c">
+                    <label for="q2c">&lt;h1&gt;</label><br>
+                    <input type="radio" name="q2" id="q2d" value="d">
+                    <label for="q2d">&lt;h6&gt;</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq3">
+                    <legend>Question 3 : Quelle balise permet d'insérer une image ?</legend>
+                    <input type="radio" name="q3" id="q3a" value="a">
+                    <label for="q3a">&lt;image&gt;</label><br>
+                    <input type="radio" name="q3" id="q3b" value="b">
+                    <label for="q3b">&lt;img&gt;</label><br>
+                    <input type="radio" name="q3" id="q3c" value="c">
+                    <label for="q3c">&lt;pic&gt;</label><br>
+                    <input type="radio" name="q3" id="q3d" value="d">
+                    <label for="q3d">&lt;src&gt;</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq4">
+                    <legend>Question 4 : Quel attribut ouvre un lien dans un nouvel onglet ?</legend>
+                    <input type="radio" name="q4" id="q4a" value="a">
+                    <label for="q4a">href="_new"</label><br>
+                    <input type="radio" name="q4" id="q4b" value="b">
+                    <label for="q4b">open="tab"</label><br>
+                    <input type="radio" name="q4" id="q4c" value="c">
+                    <label for="q4c">rel="new"</label><br>
+                    <input type="radio" name="q4" id="q4d" value="d">
+                    <label for="q4d">target="_blank"</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq5">
+                    <legend>Question 5 : Laquelle de ces listes ne contient que des balises sémantiques HTML5 ?</legend>
+                    <input type="radio" name="q5" id="q5a" value="a">
+                    <label for="q5a">header, nav, section, footer</label><br>
+                    <input type="radio" name="q5" id="q5b" value="b">
+                    <label for="q5b">div, span, p, br</label><br>
+                    <input type="radio" name="q5" id="q5c" value="c">
+                    <label for="q5c">table, tr, td, th</label><br>
+                    <input type="radio" name="q5" id="q5d" value="d">
+                    <label for="q5d">b, i, u, font</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq6">
+                    <legend>Question 6 : Que signifie CSS ?</legend>
+                    <input type="radio" name="q6" id="q6a" value="a">
+                    <label for="q6a">Computer Style Sheets</label><br>
+                    <input type="radio" name="q6" id="q6b" value="b">
+                    <label for="q6b">Cascading Style Sheets</label><br>
+                    <input type="radio" name="q6" id="q6c" value="c">
+                    <label for="q6c">Creative Style System</label><br>
+                    <input type="radio" name="q6" id="q6d" value="d">
+                    <label for="q6d">Colorful Style Sheets</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq7">
+                    <legend>Question 7 : Quelle propriété CSS change la couleur du texte ?</legend>
+                    <input type="radio" name="q7" id="q7a" value="a">
+                    <label for="q7a">font-color</label><br>
+                    <input type="radio" name="q7" id="q7b" value="b">
+                    <label for="q7b">text-color</label><br>
+                    <input type="radio" name="q7" id="q7c" value="c">
+                    <label for="q7c">color</label><br>
+                    <input type="radio" name="q7" id="q7d" value="d">
+                    <label for="q7d">background-color</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq8">
+                    <legend>Question 8 : Quel sélecteur CSS cible l'élément dont l'id est « menu » ?</legend>
+                    <input type="radio" name="q8" id="q8a" value="a">
+                    <label for="q8a">#menu</label><br>
+                    <input type="radio" name="q8" id="q8b" value="b">
+                    <label for="q8b">.menu</label><br>
+                    <input type="radio" name="q8" id="q8c" value="c">
+                    <label for="q8c">menu</label><br>
+                    <input type="radio" name="q8" id="q8d" value="d">
+                    <label for="q8d">*menu</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq9">
+                    <legend>Question 9 : Quelle méthode JavaScript retourne l'élément ayant un id donné ?</legend>
+                    <input type="radio" name="q9" id="q9a" value="a">
+                    <label for="q9a">document.getId()</label><br>
+                    <input type="radio" name="q9" id="q9b" value="b">
+                    <label for="q9b">document.findElement()</label><br>
+                    <input type="radio" name="q9" id="q9c" value="c">
+                    <label for="q9c">window.selectId()</label><br>
+                    <input type="radio" name="q9" id="q9d" value="d">
+                    <label for="q9d">document.getElementById()</label><br>
+                </fieldset>
+
+                <fieldset class="question" id="blocq10">
+                    <legend>Question 10 : Quel événement se déclenche quand on clique sur un élément ?</legend>
+                    <input type="radio" name="q10" id="q10a" value="a">
+                    <label for="q10a">onload</label><br>
+                    <input type="radio" name="q10" id="q10b" value="b">
+                    <label for="q10b">onclick</label><br>
+                    <input type="radio" name="q10" id="q10c" value="c">
+                    <label for="q10c">onchange</label><br>
+                    <input type="radio" name="q10" id="q10d" value="d">
+                    <label for="q10d">onfocus</label><br>
+                </fieldset>
+
+                <p class="actions">
+                    <input type="button" value="Valider mes réponses" class="bouton boutonPrincipal" onclick="corrigerQuiz()">
+                    <input type="reset" value="Recommencer" class="bouton boutonSecondaire" onclick="recommencerQuiz()">
+                </p>
+
+                <!-- Zones où JavaScript écrit la note et la correction (.value) -->
+                <fieldset>
+                    <legend>Résultat</legend>
+                    <p>
+                        <label for="zoneNote">Note obtenue</label><br>
+                        <input type="text" id="zoneNote" name="zoneNote" placeholder="Votre note s'affichera ici">
+                    </p>
+                    <p>
+                        <label for="resultat">Liste des bonnes réponses</label><br>
+                        <textarea id="resultat" name="resultat" rows="12" placeholder="La correction s'affichera ici"></textarea>
+                    </p>
+                </fieldset>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- ===== pied de page ===== -->
+    <footer>
+        <div class="conteneur">
+            <p>&copy; 2026 Hana Hmani, élève ingénieure en génie logiciel à l'IIT, Sfax.</p>
+            <p>
+                <a href="https://www.linkedin.com/in/hana-hmani-996b41337/" target="_blank">LinkedIn</a>
+                <a href="https://github.com/hanahmani" target="_blank">GitHub</a>
+                <a href="mailto:hanahmani3@gmail.com">E-mail</a>
+            </p>
+        </div>
+    </footer>
+
+    <a href="#haut" id="retourHaut">Haut</a>
+
+    <script type="text/javascript" src="js/script.js"></script>
+
+</body>
+</html>
