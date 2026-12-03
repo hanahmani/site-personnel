@@ -1,11 +1,3 @@
-// Script du site - Hana Hmani
-// (inclus à la fin de chaque page)
-
-
-// ===== Menu sur téléphone =====
-// Sur petit écran le menu a une hauteur de 0px (voir le CSS),
-// le bouton "Menu" l'ouvre et le ferme.
-
 var menuOuvert = false;
 
 function basculerMenu() {
@@ -28,10 +20,6 @@ if (boutonMenu != null) {
     boutonMenu.addEventListener("click", basculerMenu);
 }
 
-
-// ===== Détails des projets (page matieres.html) =====
-// numero = 1 ou 2 -> on récupère "details1", "boutonDetails1", ...
-
 function basculerDetails(numero) {
     var zone = document.getElementById("details" + numero);
     var bouton = document.getElementById("boutonDetails" + numero);
@@ -44,10 +32,6 @@ function basculerDetails(numero) {
         bouton.value = "Voir les fonctionnalités";
     }
 }
-
-
-// ===== Quiz (page quiz.html) =====
-// chaque question = un groupe de boutons radio (name="q1" ... "q10")
 
 var reponsesQuiz = [
     { nom: "q1",  bonne: "a", texte: "HTML signifie HyperText Markup Language." },
@@ -62,7 +46,6 @@ var reponsesQuiz = [
     { nom: "q10", bonne: "b", texte: "L'événement onclick se déclenche au clic sur un élément." }
 ];
 
-// renvoie la valeur cochée d'un groupe radio ("" si rien n'est coché)
 function valeurCochee(nomGroupe) {
     var groupe = document.formQuiz[nomGroupe];
     var valeur = "";
@@ -80,7 +63,6 @@ function corrigerQuiz() {
     var sansReponse = 0;
     var correction = "";
 
-    // combien de questions sans réponse ?
     for (var i = 0; i < reponsesQuiz.length; i++) {
         if (valeurCochee(reponsesQuiz[i].nom) == "") {
             sansReponse++;
@@ -95,7 +77,6 @@ function corrigerQuiz() {
         }
     }
 
-    // correction
     for (var k = 0; k < reponsesQuiz.length; k++) {
         var question = reponsesQuiz[k];
         var choix = valeurCochee(question.nom);
@@ -113,7 +94,6 @@ function corrigerQuiz() {
         }
     }
 
-    // 10 questions -> 2 points par bonne réponse
     var note = score * 2;
 
     document.getElementById("zoneNote").value = "Votre note : " + note + " / 20  (" +
@@ -124,7 +104,6 @@ function corrigerQuiz() {
     alert("Quiz terminé ! Votre note est de " + note + " / 20.");
 }
 
-// remet les couleurs de départ
 function recommencerQuiz() {
     for (var i = 0; i < reponsesQuiz.length; i++) {
         var cadre = document.getElementById("bloc" + reponsesQuiz[i].nom);
@@ -132,11 +111,6 @@ function recommencerQuiz() {
         cadre.style.borderLeftColor = "#D9DFDB";
     }
 }
-
-
-// ===== Formulaire de contact (page contact.html) =====
-// appelée par onsubmit="return verifierContact()"
-// si la fonction renvoie false, le message n'est pas envoyé
 
 function verifierContact() {
     var nom = document.getElementById("nom").value;

@@ -1,18 +1,3 @@
-/* Feuille de style - site personnel de Hana Hmani
-   Utilisée par toutes les pages du site.
-
-   Couleurs :
-   vert foncé  #2E5E4E  (menu, boutons, titres de tableaux)
-   vert clair  #E6EFEA  (badges, survol)
-   ocre        #D9A441  (petits détails)
-   texte       #26302C
-   gris        #F3F5F2  (fond d'une section sur deux)
-   bordures    #D9DFDB
-*/
-
-
-/* ---------- général ---------- */
-
 * {
     margin: 0;
     padding: 0;
@@ -36,7 +21,6 @@ h1 {
     font-size: 2.4em;
 }
 
-/* titre de section avec un trait ocre à gauche */
 h2 {
     font-size: 1.6em;
     border-left: 5px solid #D9A441;
@@ -72,9 +56,6 @@ img {
     overflow: hidden;
 }
 
-
-/* ---------- en-tête et menu ---------- */
-
 #entete {
     background-color: #2E5E4E;
     padding: 10px 0;
@@ -90,7 +71,6 @@ img {
     margin-right: 24px;
 }
 
-/* bouton du menu caché sur grand écran */
 #boutonMenu {
     position: absolute;
     top: -9999px;
@@ -117,13 +97,9 @@ img {
     border-bottom-color: #E6EFEA;
 }
 
-/* page en cours */
 #menu a.actif {
     border-bottom-color: #D9A441;
 }
-
-
-/* ---------- boutons ---------- */
 
 .bouton {
     font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
@@ -159,9 +135,6 @@ img {
     margin-top: 8px;
 }
 
-
-/* ---------- haut des pages intérieures ---------- */
-
 .bandeau {
     background-color: #F3F5F2;
     border-bottom: 1px solid #D9DFDB;
@@ -178,9 +151,6 @@ img {
     color: #4A5651;
 }
 
-
-/* ---------- sections ---------- */
-
 .section {
     padding: 45px 0;
 }
@@ -193,9 +163,6 @@ img {
     max-width: 700px;
     margin-bottom: 24px;
 }
-
-
-/* ---------- accueil ---------- */
 
 #accueil {
     padding: 55px 0 60px 0;
@@ -214,7 +181,6 @@ img {
     margin-right: 2%;
 }
 
-/* cadre ocre décalé derrière la photo */
 #photoProfil {
     border-radius: 6px;
     box-shadow: 14px 14px 0px #D9A441;
@@ -246,9 +212,6 @@ img {
     margin-right: 6px;
 }
 
-/* ---------- cartes ---------- */
-
-/* 3 cartes par ligne : 27% + 2*2% (padding) + 2*1% (marge) = 33% */
 .carte {
     float: left;
     width: 27%;
@@ -289,9 +252,6 @@ img {
     margin-bottom: 10px;
 }
 
-
-/* ---------- badges ---------- */
-
 .badges {
     list-style-type: none;
     overflow: hidden;
@@ -307,9 +267,6 @@ img {
     padding: 2px 10px;
     margin: 0 6px 6px 0;
 }
-
-
-/* ---------- détails des projets (ouverts avec JavaScript) ---------- */
 
 .details {
     height: 0;
@@ -335,9 +292,6 @@ img {
     color: #FFFFFF;
 }
 
-
-/* ---------- parcours / expériences ---------- */
-
 .etape {
     border-left: 2px solid #D9DFDB;
     padding: 2px 0 2px 22px;
@@ -348,9 +302,6 @@ img {
 .etape:hover {
     border-left-color: #D9A441;
 }
-
-
-/* ---------- listes et colonnes ---------- */
 
 .listeSimple {
     margin: 0 0 16px 22px;
@@ -365,9 +316,6 @@ img {
     width: 46%;
     margin-right: 4%;
 }
-
-
-/* ---------- tableaux ---------- */
 
 .cadreTableau {
     overflow: auto;
@@ -404,9 +352,6 @@ tr:hover td {
     background-color: #F3F5F2;
 }
 
-
-/* ---------- témoignage ---------- */
-
 .temoignage {
     border-left: 4px solid #D9A441;
     padding: 6px 0 6px 24px;
@@ -422,9 +367,6 @@ tr:hover td {
     color: #2E5E4E;
     font-weight: bold;
 }
-
-
-/* ---------- formulaires ---------- */
 
 fieldset {
     border: 1px solid #D9DFDB;
@@ -486,7 +428,6 @@ input[type="submit"], input[type="reset"], input[type="button"].bouton {
     margin-right: 4px;
 }
 
-/* quiz */
 .question {
     border-left: 4px solid #D9DFDB;
 }
@@ -504,9 +445,6 @@ input[type="submit"], input[type="reset"], input[type="button"].bouton {
 #resultat {
     height: 250px;
 }
-
-
-/* ---------- pied de page ---------- */
 
 footer {
     background-color: #1E2924;
@@ -544,9 +482,6 @@ footer a {
     color: #1E2924;
 }
 
-
-/* ---------- tablette ---------- */
-
 @media only screen and (max-width: 1024px) {
 
     .carte {
@@ -561,9 +496,6 @@ footer a {
         line-height: 2.6;
     }
 }
-
-
-/* ---------- téléphone ---------- */
 
 @media only screen and (max-width: 600px) {
 
@@ -586,7 +518,6 @@ footer a {
         padding: 5px 12px;
     }
 
-    /* menu fermé, ouvert par la fonction basculerMenu() */
     #menu {
         height: 0;
         overflow: hidden;
